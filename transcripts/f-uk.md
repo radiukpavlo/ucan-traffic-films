@@ -17,15 +17,11 @@ U_CAN · грантова угода № 101148374
 
 Пілотна команда ХНУ провела симуляцію десяти регульованих перехресть. Чи можна зменшити все це кращим налаштуванням світлофорів?
 
-P4 · Computer Modeling in Engineering & Sciences · прийнято до друку, ще не опубліковано
-
 ## 00:00:21.767
 
 [Ілюстрація]
 
 На перехресті Свободи й Прибузької дві камери записали 24 хвилини руху.
-
-P3 · IET Cyber-Systems and Robotics · на рецензуванні
 
 ## 00:00:26.800
 
@@ -40,8 +36,6 @@ P3 · IET Cyber-Systems and Robotics · на рецензуванні
 [Симуляція · Ілюстрація]
 
 Рух змінюється протягом дня. У дослідженнях використали п’ять заданих режимів руху — ранковий, вечірній, «Гречани», змішаний і режим низької активності.
-
-P1 · Future Transportation 5(4), 152 · 2025 · doi.org/10.3390/futuretransp5040152
 
 ## 00:00:51.900
 
@@ -78,8 +72,6 @@ P1 · Future Transportation 5(4), 152 · 2025 · doi.org/10.3390/futuretransp504
 [Симуляція · Ілюстрація · модельне дослідження]
 
 Далі — модельне перехрестя на підйомі 3,8 градуса.
-
-P2 · Future Transportation 6(2), 82 · 2026 · doi.org/10.3390/futuretransp6020082
 
 ## 00:01:44.067
 
@@ -137,7 +129,7 @@ An Adaptive Machine Learning Approach to Sustainable Traffic Planning: High-Fide
 
 Topography-Aware Deep Reinforcement Learning with Contextual Reward Engineering for Sustainable and Efficient Urban Traffic Control. Future Transportation 6(2), 82, 2026. DOI 10.3390/futuretransp6020082
 
-From Urban Video to Adaptive Traffic Signals: Digital Twin and Deep Reinforcement Learning under Real-World Demand. IET Cyber-Systems and Robotics, редакція R1. На рецензуванні. Том, номер статті й DOI відсутні
+Пілотна команда ХНУ порівняла фіксований план і навчений контролер у SUMO на цифровому двійнику перехрестя вулиць Свободи й Прибузької.
 
 Scenario-Oriented Optimization of Traffic Signal Control for CO₂ Emissions Based on Traffic Patterns. Computer Modeling in Engineering & Sciences. Прийнято до друку 9 грудня 2026 року, ще не опубліковано. Том, номер статті й DOI відсутні
 

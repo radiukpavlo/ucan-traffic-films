@@ -19,8 +19,6 @@ Traffic changes throughout the day, but a single fixed plan repeats identical ti
 
 The team used simulation to seek separate plans for five traffic patterns across ten junctions.
 
-P4 · Computer Modeling in Engineering & Sciences · accepted for publication, not yet published
-
 ## 00:00:20.133
 
 [Simulation · Illustration]

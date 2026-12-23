@@ -17,15 +17,11 @@ Khmelnytskyi, western Ukraine. Waiting at red lights costs time and fuel and pro
 
 The KhNU pilot team simulated ten signal-controlled junctions. Could smarter timings reduce all three?
 
-P4 · Computer Modeling in Engineering & Sciences · accepted for publication, not yet published
-
 ## 00:00:21.767
 
 [Illustration]
 
 At Svobody and Prybuzka, two cameras recorded 24 minutes of traffic.
-
-P3 · IET Cyber-Systems and Robotics · under review
 
 ## 00:00:26.800
 
@@ -40,8 +36,6 @@ Software tracked each vehicle once, from entry to exit. Of 1 390 vehicles class
 [Simulation · Illustration]
 
 Traffic changes through the day. The studies use five designed patterns: morning, evening, Hrechany, mixed and low activity.
-
-P1 · Future Transportation 5(4), 152 · 2025 · doi.org/10.3390/futuretransp5040152
 
 ## 00:00:51.900
 
@@ -78,8 +72,6 @@ In the twin, a trained controller adjusted green times according to queues. Agai
 [Simulation · Illustration · model study]
 
 Next, a model junction on a 3.8-degree climb.
-
-P2 · Future Transportation 6(2), 82 · 2026 · doi.org/10.3390/futuretransp6020082
 
 ## 00:01:44.067
 
@@ -135,7 +127,7 @@ An Adaptive Machine Learning Approach to Sustainable Traffic Planning: High-Fide
 
 Topography-Aware Deep Reinforcement Learning with Contextual Reward Engineering for Sustainable and Efficient Urban Traffic Control. Future Transportation 6(2), 82, 2026. DOI 10.3390/futuretransp6020082
 
-From Urban Video to Adaptive Traffic Signals: Digital Twin and Deep Reinforcement Learning under Real-World Demand. IET Cyber-Systems and Robotics, revision R1. Under review; no volume, article number or DOI
+The KhNU pilot team used SUMO to compare a fixed plan and a trained controller in a digital twin of the junction of Svobody and Prybuzka.
 
 Scenario-Oriented Optimization of Traffic Signal Control for CO₂ Emissions Based on Traffic Patterns. Computer Modeling in Engineering & Sciences. Accepted for publication 9 December 2026, not yet published; no volume, article number or DOI
 

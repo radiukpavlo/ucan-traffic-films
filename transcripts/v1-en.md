@@ -19,8 +19,6 @@ They are morning traffic, evening traffic, Hrechany, mixed traffic and low activ
 
 [00:00:13.033 · Two arrows illustrate inbound movements. The marker locates S07.]
 
-P1 · Future Transportation 5(4), 152 · 2025 · doi.org/10.3390/futuretransp5040152
-
 ## 00:00:17.667
 
 [Simulation · Illustration]

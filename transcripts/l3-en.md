@@ -13,8 +13,6 @@ Estimate from the elevation model · 3.0° · model-study truck · 9 000 kg
 
 [00:00:05.000 · The elevation model estimates this street’s grade at 3.0°. The street only illustrates the model study. The 9 000 kg truck is from that study.]
 
-P2 · Future Transportation 6(2), 82 · 2026 · doi.org/10.3390/futuretransp6020082
-
 ## 00:00:11.000
 
 [Simulation · Illustration · model study]

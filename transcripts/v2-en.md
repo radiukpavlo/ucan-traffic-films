@@ -11,8 +11,6 @@ U_CAN · Grant Agreement 101148374
 
 At Svobody and Prybuzka, two cameras recorded 24 minutes of traffic.
 
-P3 · IET Cyber-Systems and Robotics · under review
-
 ## 00:00:08.033
 
 [Illustration]
@@ -47,7 +45,7 @@ All results are from simulation. No controller was tested on the street.
 
 Funded by the European Union under HORIZON-MISS-2023-CIT-02 call, GA 101148374. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or CINEA. Neither the European Union nor the granting authority can be held responsible for them.
 
-From Urban Video to Adaptive Traffic Signals: Digital Twin and Deep Reinforcement Learning under Real-World Demand. IET Cyber-Systems and Robotics, revision R1. Under review; no volume, article number or DOI
+The KhNU pilot team used SUMO to compare a fixed plan and a trained controller in a digital twin of the junction of Svobody and Prybuzka.
 
 Map data © OpenStreetMap contributors, openstreetmap.org/copyright (ODbL 1.0)
 

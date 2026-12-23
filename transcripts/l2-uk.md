@@ -11,8 +11,6 @@ U_CAN · грантова угода № 101148374
 
 S07 · цифровий двійник
 
-P3 · IET Cyber-Systems and Robotics · на рецензуванні
-
 ## 00:00:07.000
 
 [Симуляція]
@@ -39,7 +37,7 @@ ucan-ukraine.eu
 
 Funded by the European Union under HORIZON-MISS-2023-CIT-02 call, GA 101148374. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or CINEA. Neither the European Union nor the granting authority can be held responsible for them.
 
-From Urban Video to Adaptive Traffic Signals: Digital Twin and Deep Reinforcement Learning under Real-World Demand. IET Cyber-Systems and Robotics, редакція R1. На рецензуванні. Том, номер статті й DOI відсутні
+Пілотна команда ХНУ порівняла фіксований план і навчений контролер у SUMO на цифровому двійнику перехрестя вулиць Свободи й Прибузької.
 
 Картографічні дані © Учасники OpenStreetMap, openstreetmap.org/copyright (ODbL 1.0)
 

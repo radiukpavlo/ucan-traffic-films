@@ -19,8 +19,6 @@ S07 · Svobody / Prybuzka · 119 s → 59 s
 
 [00:00:11.000 · Two bars compare the model’s all-day and evening signal cycles.]
 
-P4 · Computer Modeling in Engineering & Sciences · accepted for publication, not yet published
-
 ## 00:00:17.000
 
 [Simulation]

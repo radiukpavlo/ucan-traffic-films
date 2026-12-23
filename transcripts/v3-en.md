@@ -11,8 +11,6 @@ U_CAN · Grant Agreement 101148374
 
 A model junction on a 3.8-degree climb, with heavy trucks in the mix.
 
-P2 · Future Transportation 6(2), 82 · 2026 · doi.org/10.3390/futuretransp6020082
-
 ## 00:00:09.933
 
 [Simulation · Illustration · model study]

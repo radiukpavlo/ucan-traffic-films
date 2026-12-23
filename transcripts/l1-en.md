@@ -11,8 +11,6 @@ U_CAN · Grant Agreement 101148374
 
 Morning · Evening · Hrechany · Mixed · Low activity
 
-P1 · Future Transportation 5(4), 152 · 2025 · doi.org/10.3390/futuretransp5040152
-
 ## 00:00:10.000
 
 [Simulation · Illustration]

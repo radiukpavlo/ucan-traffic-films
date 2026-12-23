@@ -34,6 +34,11 @@
       if (link.dataset.source === current.id) link.setAttribute('aria-current','true');
       else link.removeAttribute('aria-current');
     });
+    const selected=choices.find(el=>el.dataset.source===card.id);
+    if(selected && !selected.hidden) {
+      const tray=selected.parentElement, area=tray.getBoundingClientRect(), box=selected.getBoundingClientRect();
+      if(box.top<area.top||box.bottom>area.bottom)tray.scrollTop+=box.top-area.top-(area.height-box.height)/2;
+    }
     const v = player();
     if (Number.isInteger(seek)) {
       const f = Math.max(0, Math.min(+current.dataset.frames-1, seek));
@@ -41,7 +46,7 @@
       const jump = () => {
         if (v !== player()) return;
         v.currentTime = (f + .1) / 30;
-        $('.play', card).hidden = true;
+
       };
       if (v.readyState >= 1) jump();
       else {
@@ -66,18 +71,139 @@
     box.select();
     try { return doc.execCommand('copy'); } catch { return false; } finally { box.remove(); }
   };
+  // Keep the waiting timer, open subtitles and map credit visible when paused.
+  function outsideControls(card, v, play) {
+    const viewport = v.closest('.viewport');
+    const stage = doc.createElement('div');
+    const bar = doc.createElement('div');
+    stage.className='film-stage';
+    bar.className='transport';
+    bar.setAttribute('role','group');
+    bar.setAttribute('aria-label',t('Playback','Відтворення'));
+    const ua = (el,label) => {el.setAttribute('aria-label',label);el.title=label;};
+    const glyph = d => '<svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+d+'</svg>';
+    const make = (name,label,d) => {
+      const btn=doc.createElement('button');
+      btn.type='button';btn.className=name;btn.innerHTML=glyph(d);ua(btn,label);
+      bar.append(btn);return btn;
+    };
+    const frames=+card.dataset.frames;
+    const stamp=doc.createElement('span');
+    const scrub=doc.createElement('input');
+    const speech=card.id==='f'||card.id.startsWith('v');
+    const title=v.getAttribute('aria-label');
+    const playSymbol=play.innerHTML;
+    scrub.type='range';scrub.className='seek';scrub.step=1;scrub.min=0;scrub.max=frames-1;scrub.value=0;
+    ua(scrub,t('Film position. Use the arrow keys to step by one frame.','Позиція у відео. Клавіші зі стрілками змінюють позицію на один кадр.'));
+    stamp.className='timecode';stamp.setAttribute('aria-hidden','true');
+    bar.append(play,stamp,scrub);
+    const mark=()=>{
+      const f=frame(v);
+      if (!dragging) scrub.value=f;
+      const now=time(f/30);
+      const end=time(Math.round(frames/30));
+      stamp.textContent=now+' / '+end;
+      scrub.setAttribute('aria-valuetext',now+' · '+t('frame ','кадр ')+f);
+    };
+    let dragging=false;
+    const showPlay=()=>{
+      const stopped=v.paused||v.ended;
+      play.innerHTML=stopped?playSymbol:glyph('<path d="M8 5v14M16 5v14" stroke-width="4"/>');
+      ua(play,(stopped?t('Play','Відтворити'):t('Pause','Пауза'))+' · '+title);
+      mark();
+    };
+    const toggle=async()=>{
+      if(!v.paused){v.pause();return;}
+      try{await v.play();}catch{showPlay();if (v.error) restore();}
+    };
+    const seek=f=>{
+      f=Math.max(0,Math.min(frames-1,f));
+      const go=()=>{v.currentTime=(f+.1)/30;};
+      if(v.readyState>=1)go();
+      else{v.onloadedmetadata=()=>{v.onloadedmetadata=null;go();};if(v.networkState!==v.NETWORK_LOADING)v.load();}
+    };
+    scrub.addEventListener('input',()=>{dragging=true;seek(+scrub.value);});
+    for(const event of ['change','blur','pointercancel'])scrub.addEventListener(event,()=>{dragging=false;});
+    for(const event of ['timeupdate','seeked','loadedmetadata'])v.addEventListener(event,mark);
+    for(const event of ['play','pause','ended'])v.addEventListener(event,showPlay);
+    v.addEventListener('play',()=>cards.forEach(c=>{if(c!==card)$('video',c).pause();}));
+    let sound;
+    if (speech) {
+      sound=make('audio-toggle',t('Mute','Вимкнути звук'),'');
+      const slider=doc.createElement('input');
+      slider.type='range';slider.min=0;slider.max=1;slider.step=.05;slider.value=v.volume;
+      slider.className='volume';ua(slider,t('Volume','Гучність'));
+      const icon=()=>{
+        const muted=v.muted||v.volume===0;
+        sound.innerHTML=glyph('<path d="M3 9v6h4l5 4V5L7 9H3Z"/>'+(muted?'<path d="m16 9 6 6m-6 0 6-6"/>':'<path d="M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/>'));
+        ua(sound,muted?t('Unmute','Увімкнути звук'):t('Mute','Вимкнути звук'));
+        slider.value=muted?0:v.volume;
+      };
+      sound.addEventListener('click',()=>{if(v.volume===0){v.volume=.7;v.muted=false;}else v.muted=!v.muted;});
+      slider.addEventListener('input',()=>{v.muted=false;v.volume=+slider.value;});
+      v.addEventListener('volumechange',icon);
+      bar.append(slider);icon();
+    }
+    const rate=doc.createElement('select');
+    rate.className='speed';ua(rate,t('Playback speed','Швидкість відтворення'));
+    for(const value of [.5,.75,1,1.25,1.5,2]){
+      const option=new Option(String(value).replace('.',uk?',':'.')+'×',String(value),value===1,value===1);
+      rate.append(option);
+    }
+    rate.addEventListener('change',()=>{v.playbackRate=+rate.value;});
+    bar.append(rate);
+    const full=make('expand',t('Full screen','На весь екран'),'<path d="M3 9V4h5m8 0h5v5m0 6v5h-5m-8 0H3v-5"/>');
+    const fullscreen=async()=>{
+      try{
+        if(doc.fullscreenElement)await doc.exitFullscreen();
+        else if(stage.requestFullscreen&&doc.fullscreenEnabled)await stage.requestFullscreen();
+        else if(v.webkitEnterFullscreen)v.webkitEnterFullscreen();
+      }catch{v.focus();}
+    };
+    if(!doc.fullscreenEnabled&&!v.webkitEnterFullscreen)full.hidden=true;
+    full.addEventListener('click',fullscreen);
+    doc.addEventListener('fullscreenchange',()=>ua(full,doc.fullscreenElement===stage?t('Exit full screen','Вийти з повноекранного режиму'):t('Full screen','На весь екран')));
+    const keys=e=>{
+      if(e.ctrlKey||e.altKey||e.metaKey)return;
+      switch(e.key.toLowerCase()){
+        case ' ':case 'enter':case 'k':toggle();break;
+        case 'f':fullscreen();break;
+        case 'm':if(sound)sound.click();break;
+        case 'arrowright':seek(frame(v)+(v.paused?1:150));break;
+        case 'arrowleft':seek(frame(v)-(v.paused?1:150));break;
+        case 'home':seek(0);break;
+        case 'end':seek(frames-1);break;
+        default:return;
+      }
+      e.preventDefault();
+    };
+    function restore(){
+      v.controls=true;bar.hidden=true;
+      v.removeEventListener('click',toggle);v.removeEventListener('keydown',keys);
+    }
+    play.addEventListener('click',toggle);
+    v.addEventListener('click',toggle);
+    v.addEventListener('keydown',keys);
+    v.addEventListener('error',restore,{once:true});
+    viewport.before(stage);stage.append(viewport,bar);
+    play.hidden=false;v.controls=false;v.tabIndex=0;
+    showPlay();
+  }
+
+  const collection = doc.getElementById('collection-link');
+  if (collection) {
+    collection.hidden = false;
+    collection.addEventListener('click', async () => {
+      const message = doc.getElementById('collection-status');
+      const url = collection.dataset.link;
+      const ok = await copyText(url);
+      message.textContent = ok ? t('Link copied', 'Посилання скопійовано') : url;
+      if (ok) setTimeout(() => {message.textContent='';}, 2800);
+    });
+  }
   cards.forEach(card => {
     const v = $('video',card), play = $('.play',card), link = $('.copy-time',card);
-    play.hidden = false;
-    play.addEventListener('click', async () => {
-      play.hidden = true;
-      try { await v.play(); } catch { v.focus(); }
-    });
-    v.addEventListener('play', () => {
-      play.hidden = true;
-      cards.forEach(c => {if(c !== card) $('video',c).pause();});
-    });
-    v.addEventListener('ended', () => {play.hidden = false;});
+    outsideControls(card,v,play);
     v.addEventListener('timeupdate', () => {
       if (chapters.length) {
         const active=chapters.findLast(el=>+el.dataset.frame<=frame(v));
