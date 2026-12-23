@@ -1,0 +1,48 @@
+WEBVTT
+
+1
+00:00:03.000 --> 00:00:09.867
+A model junction on a 3.8-degree
+climb, with heavy trucks in the mix.
+
+2
+00:00:09.933 --> 00:00:12.867
+This street only illustrates the model.
+
+3
+00:00:12.933 --> 00:00:17.200
+On a climb, a heavy truck
+that stops must restart against gravity,
+
+4
+00:00:17.267 --> 00:00:20.600
+which costs extra fuel and carbon dioxide.
+
+5
+00:00:20.667 --> 00:00:24.967
+So the study rewarded
+fewer uphill stops and starts.
+
+6
+00:00:25.033 --> 00:00:30.833
+Against a standard learning controller,
+modelled carbon dioxide fell 4.7%;
+
+7
+00:00:30.900 --> 00:00:34.100
+against MaxPressure, 8.6%.
+
+8
+00:00:34.167 --> 00:00:38.600
+Compared with the learning controller,
+trips and queues were shorter too.
+
+9
+00:00:39.367 --> 00:00:45.000
+The price: on average,
+6.46 seconds more waiting at the signal
+
+10
+00:00:45.067 --> 00:00:49.433
+than with that controller.
+All results are from simulation.

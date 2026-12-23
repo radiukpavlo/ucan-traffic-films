@@ -1,0 +1,13 @@
+:root {
+  --radius-none: 0;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-pill: 999px;
+  --border-width-hair: 1px;
+  --border-width-rule: 2px;
+  --border-width-bar: 4px;     
+  --border-width-band: 8px;
+  --border-default: var(--border-width-hair) solid var(--border-hairline);
+  --border-accent: var(--border-width-rule) solid var(--accent-primary);
+  --border-strong-rule: var(--border-width-rule) solid var(--border-strong);
+}

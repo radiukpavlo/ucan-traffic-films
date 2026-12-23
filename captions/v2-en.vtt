@@ -1,0 +1,50 @@
+WEBVTT
+
+1
+00:00:03.000 --> 00:00:07.967
+At Svobody and Prybuzka, two cameras
+recorded 24 minutes of traffic.
+
+2
+00:00:08.033 --> 00:00:12.000
+Software tracked each vehicle once,
+from entry to exit.
+
+3
+00:00:12.067 --> 00:00:17.933
+Of 1 390 vehicles classified,
+35 U-turns were set aside,
+
+4
+00:00:18.000 --> 00:00:20.867
+leaving 1 355.
+
+5
+00:00:20.933 --> 00:00:26.500
+Here it runs the site’s fixed plan.
+The through signals turn amber.
+
+6
+00:00:26.567 --> 00:00:32.367
+Left-turners have waited through their
+red, however long the queue, and go next.
+
+7
+00:00:32.867 --> 00:00:36.933
+In the twin,
+a trained controller responded to queues.
+
+8
+00:00:37.000 --> 00:00:42.133
+Against the site’s fixed plan,
+it cut delay per vehicle by 18%,
+
+9
+00:00:42.200 --> 00:00:47.400
+and an exploratory measure showed
+8% less modelled carbon dioxide.
+
+10
+00:00:47.467 --> 00:00:51.333
+A tuned MaxPressure controller
+did at least as well.

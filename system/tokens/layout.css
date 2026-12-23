@@ -1,0 +1,13 @@
+:root{
+  --bp-sm:  480px;  
+  --bp-md:  768px;  
+  --bp-lg: 1024px;  
+  --bp-xl: 1280px;  
+  --container-text:  68ch;   
+  --container-wide: 1180px;  
+  --container-full: 100%;    
+  --gutter:          24px;
+  --gutter-lg:       40px;
+  --measure-min: 45ch;
+  --measure-max: 85ch;
+}

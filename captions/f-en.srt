@@ -1,0 +1,173 @@
+1
+00:00:05,000 --> 00:00:07,533
+Khmelnytskyi, western Ukraine.
+
+2
+00:00:07,600 --> 00:00:12,800
+Waiting at red lights costs time
+and fuel and produces carbon dioxide.
+
+3
+00:00:12,867 --> 00:00:18,133
+The KhNU pilot team simulated
+ten signal-controlled junctions.
+
+4
+00:00:18,200 --> 00:00:21,100
+Could smarter timings reduce all three?
+
+5
+00:00:21,767 --> 00:00:26,733
+At Svobody and Prybuzka, two cameras
+recorded 24 minutes of traffic.
+
+6
+00:00:26,800 --> 00:00:30,867
+Software tracked each vehicle once,
+from entry to exit.
+
+7
+00:00:30,933 --> 00:00:37,167
+Of 1 390 vehicles classified,
+35 U-turns were set aside,
+
+8
+00:00:37,233 --> 00:00:41,533
+leaving 1 355 to rebuild in the model.
+
+9
+00:00:41,600 --> 00:00:46,433
+Traffic changes through the day.
+The studies use five designed patterns:
+
+10
+00:00:46,500 --> 00:00:50,200
+morning, evening, Hrechany,
+mixed and low activity.
+
+11
+00:00:51,900 --> 00:00:56,767
+Every ten minutes,
+vehicle counts by lane form a fingerprint.
+
+12
+00:00:56,833 --> 00:01:00,667
+In simulated traffic,
+the method named the designed pattern
+
+13
+00:01:00,733 --> 00:01:05,600
+with an average accuracy of 92.8 to 95.0%.
+
+14
+00:01:05,667 --> 00:01:09,667
+From the camera counts,
+the team built a digital twin
+
+15
+00:01:09,733 --> 00:01:12,733
+with the junction’s real turning mix.
+
+16
+00:01:12,800 --> 00:01:18,367
+Here it runs the site’s fixed plan.
+The through signals turn amber.
+
+17
+00:01:18,433 --> 00:01:24,233
+Left-turners have waited through their
+red, however long the queue, and go next.
+
+18
+00:01:24,733 --> 00:01:30,100
+In the twin, a trained controller
+adjusted green times according to queues.
+
+19
+00:01:30,167 --> 00:01:35,167
+Against the fixed plan,
+it cut delay per vehicle by 18%.
+
+20
+00:01:35,233 --> 00:01:39,033
+A tuned MaxPressure controller
+did at least as well.
+
+21
+00:01:39,100 --> 00:01:44,000
+Next, a model junction
+on a 3.8-degree climb.
+
+22
+00:01:44,067 --> 00:01:47,033
+This street only illustrates the model.
+
+23
+00:01:47,100 --> 00:01:51,467
+On a climb, a heavy truck
+that stops must restart against gravity,
+
+24
+00:01:51,533 --> 00:01:54,900
+which costs extra fuel and carbon dioxide.
+
+25
+00:01:54,967 --> 00:02:00,367
+Rewarding fewer uphill stops
+cut modelled carbon dioxide 4.7%
+
+26
+00:02:00,433 --> 00:02:04,600
+below a standard learning controller,
+with shorter trips and queues.
+
+27
+00:02:04,667 --> 00:02:09,200
+The price: 6.46 seconds
+more waiting, on average.
+
+28
+00:02:09,267 --> 00:02:13,200
+One fixed plan applies identical
+timings throughout the day.
+
+29
+00:02:13,267 --> 00:02:17,433
+Another simulation study sought
+separate plans for each pattern.
+
+30
+00:02:18,733 --> 00:02:21,967
+Here, the evening plan shortens the cycle.
+
+31
+00:02:22,033 --> 00:02:23,900
+Compared with starting plans,
+
+32
+00:02:23,967 --> 00:02:28,233
+retiming ten junctions cut
+modelled network carbon dioxide
+
+33
+00:02:28,300 --> 00:02:31,300
+by 2.90% with pattern plans
+
+34
+00:02:31,367 --> 00:02:35,267
+and 2.41% with one all-day plan.
+
+35
+00:02:35,633 --> 00:02:40,433
+All these results come from simulation.
+In the ten-junction model,
+
+36
+00:02:40,500 --> 00:02:44,667
+the best detector-based controllers
+did better than the pattern plans.
+
+37
+00:02:44,733 --> 00:02:50,133
+A field test would have to measure queues,
+delays and stops at real junctions.

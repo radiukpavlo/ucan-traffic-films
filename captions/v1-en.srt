@@ -1,0 +1,37 @@
+1
+00:00:03,000 --> 00:00:06,467
+Traffic in Khmelnytskyi
+changes throughout the day.
+
+2
+00:00:06,533 --> 00:00:12,067
+In simulation studies, the KhNU pilot team
+defined five traffic patterns.
+
+3
+00:00:12,133 --> 00:00:17,600
+They are morning traffic, evening traffic,
+Hrechany, mixed traffic and low activity.
+
+4
+00:00:17,667 --> 00:00:22,600
+Every ten minutes, vehicle counts
+on individual lanes form a fingerprint.
+
+5
+00:00:22,667 --> 00:00:26,367
+The method compares two ways
+of grouping similar fingerprints
+
+6
+00:00:26,433 --> 00:00:28,200
+and selects the better one.
+
+7
+00:00:28,267 --> 00:00:29,967
+In simulated traffic,
+
+8
+00:00:30,033 --> 00:00:36,900
+it named the designed pattern
+with an average accuracy of 92.8 to 95.0%.

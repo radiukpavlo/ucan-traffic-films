@@ -1,0 +1,51 @@
+1
+00:00:03,000 --> 00:00:05,267
+Traffic changes throughout the day,
+
+2
+00:00:05,333 --> 00:00:09,700
+but a single fixed plan
+repeats identical timings all day.
+
+3
+00:00:09,767 --> 00:00:13,533
+An empty street can receive
+green while a queue waits.
+
+4
+00:00:13,600 --> 00:00:15,433
+The team used simulation
+
+5
+00:00:15,500 --> 00:00:20,067
+to seek separate plans for five
+traffic patterns across ten junctions.
+
+6
+00:00:20,133 --> 00:00:25,267
+At Svobody and Prybuzka, the evening
+plan halves the all-day plan’s cycle,
+
+7
+00:00:25,333 --> 00:00:31,800
+from 119 to 59 seconds,
+so each street gets green twice as often.
+
+8
+00:00:31,867 --> 00:00:36,567
+With a plan per pattern,
+modelled carbon dioxide across the network
+
+9
+00:00:36,633 --> 00:00:40,600
+fell 2.90%
+from the model’s starting plans,
+
+10
+00:00:40,667 --> 00:00:44,967
+against 2.41% for one all-day plan.
+
+11
+00:00:45,033 --> 00:00:49,633
+The best detector-based controllers
+did better than the pattern plans.

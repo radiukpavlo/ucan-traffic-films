@@ -1,0 +1,27 @@
+:root {
+  --space-0: 0;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --slide-w: 1280px; 
+  --slide-h: 720px; 
+  --slide-band-h: 181px;       
+  --slide-band-w: 587px;       
+  --slide-field-top: 179px;    
+  --slide-title-x: 43px;       
+  --slide-title-y: 43px;
+  --slide-body-x: 43px;
+  --slide-body-y: 222px;
+  --slide-footer-h: 348px;     
+  --slide-gutter: 43px;
+  --doc-page-w: 210mm; 
+  --doc-page-h: 297mm; 
+  --doc-margin: 25mm;
+  --doc-band-h: 18mm;           
+}
