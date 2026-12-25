@@ -36,7 +36,6 @@ The price: on average, 6.46 seconds more waiting at the signal than with that co
 ## Credits
 
 KhNU pilot team, Khmelnytskyi National University
-City of Khmelnytskyi
 ucan-ukraine.eu
 
 All results are from simulation. No controller was tested on the street.

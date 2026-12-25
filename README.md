@@ -1,40 +1,44 @@
-# Khmelnytskyi traffic simulations · Feedback edition
+# Khmelnytskyi pilot of U_CAN · Adaptive traffic signals
 
-U_CAN · Khmelnytskyi National University · KhNU pilot team · 23 December 2026 · Revision 2
+U_CAN · Khmelnytskyi National University · KhNU pilot team · 25 December 2026
 
-**[Permanent link to film L4](https://radiukpavlo.github.io/ucan-traffic-films/index.html#l4) · [Watch in English](https://radiukpavlo.github.io/ucan-traffic-films/) · [Дивитися українською](https://radiukpavlo.github.io/ucan-traffic-films/index-uk.html)**
+**[Open the website in English](https://radiukpavlo.github.io/ucan-traffic-films/) · [Відкрити сайт українською](https://radiukpavlo.github.io/ucan-traffic-films/index-uk.html)**
 
-[All materials in both languages](https://github.com/radiukpavlo/ucan-traffic-films/releases/download/feedback-2026-12-23-r2/ucan-traffic-films-en-uk.zip) · [Full-quality downloads](https://github.com/radiukpavlo/ucan-traffic-films/releases/tag/feedback-2026-12-23-r2)
+[Films](https://radiukpavlo.github.io/ucan-traffic-films/films.html) · [Download the films and the website](https://github.com/radiukpavlo/ucan-traffic-films/releases/tag/films-2026-12-25)
 
-All results are from simulation. Field video supplied traffic demand in one study and a check in another. The team did not test a controller on the street.
+**All results are from simulation. No controller has been tested on the street.** No decision to change real signals has been made.
 
-Watch the main film, four vertical films and four silent loops in either language. Browse the nine slides or open the PowerPoint file for speaker notes. Narration is in British English. The Ukrainian versions have Ukrainian text and subtitles. Silent films use on-screen text.
+## What is here
 
-The films use quieter labels with map credit at the lower right. The slides, speaker notes, storyboards and transcripts describe the S07 comparison in SUMO. The figures, film lengths and sound are unchanged.
+- A website with eleven pages in English and Ukrainian: the pilot, its results, films, publications, questions and answers.
+- Eighteen films: one main film, four vertical films and four films without sound, each in both languages. The narration is in English; the Ukrainian versions have Ukrainian text and subtitles.
+- Subtitles, transcripts and preview pictures of the films.
 
-## How to review
+The main film here is a smaller copy for the browser (720p). The release holds it in full size (1080p), together with all other films and a ZIP file with the website for use without internet. Unpack the whole ZIP file, then open **index.html** or **index-uk.html**. To check a download, compare it with **SHA256SUMS.txt** in the release.
 
-1. Open the film page above. For offline viewing, extract the complete ZIP and open **index.html** or **index-uk.html**.
-2. Rate overall clarity from 1 to 5. An impression and a comment about a film, time or slide are optional.
-3. Copy or save the review for a private reply to the person who shared the material. The page sends nothing when you copy or save. If you choose to open a GitHub draft, GitHub receives your text. You decide whether to submit it. **GitHub Issues are public. Anyone can read a posted review and see your GitHub account name. Leave out personal or confidential information.**
+Links to the edition of 23 December 2026 still open. A link to a film on the first page, such as [index.html#l4](https://radiukpavlo.github.io/ucan-traffic-films/index.html#l4), leads to the same film. The slides and storyboards of that edition stay in *documents*; they are not part of the new website.
 
-The named ZIP includes the revised full-resolution MP4s, SRT and WebVTT for narrated films, transcripts, posters, PowerPoint and PDF slides, and storyboard books. The repository source archives contain browser copies and link to the PowerPoint files in the Release. To check a download, compare its SHA-256 digest with the corresponding entry in **SHA256SUMS.txt** in the Release.
+## Your opinion
+
+Write to the pilot team at the address on the [contacts page](https://radiukpavlo.github.io/ucan-traffic-films/contacts.html), or open an issue here. **GitHub issues are public. Anyone can read them and see your account name. Leave out personal or confidential information.**
 
 ## Українською
 
-[Постійне посилання на відео L4](https://radiukpavlo.github.io/ucan-traffic-films/index.html#l4). Підписи у відео стали стриманішими. Згадку про OpenStreetMap перенесено в правий нижній кут. У слайдах, нотатках, розкадруваннях і текстах описано порівняння в SUMO для перехрестя S07. Показники, тривалість і звук не змінилися.
+**Усі результати отримано в симуляції. Жодного контролера не випробовували на вулиці.** Рішення про зміну роботи реальних світлофорів не ухвалювали.
 
-Усі результати отримано в симуляції. В одному дослідженні з відео з вулиць взято попит, в іншому — дані для перевірки. Команда не випробовувала контролери на вулицях.
+- Сайт з одинадцяти сторінок українською та англійською: пілотний проєкт, результати, фільми, публікації, запитання й відповіді.
+- Вісімнадцять фільмів: головний фільм, чотири вертикальні й чотири без звуку, кожен двома мовами. Озвучення англійською, українські версії мають український текст і субтитри.
+- Субтитри, тексти й кадри фільмів.
 
-Оберіть основний фільм, одне з чотирьох вертикальних відео або чотирьох відео без звуку. Перегляньте дев’ять слайдів або відкрийте файл PowerPoint із нотатками доповідача. Озвучка англійською, текст і субтитри в українській версії українською.
+[Завантажити фільми й сайт](https://github.com/radiukpavlo/ucan-traffic-films/releases/tag/films-2026-12-25). Щоб переглянути сайт без інтернету, розпакуйте весь архів ZIP і відкрийте **index-uk.html**. Посилання на випуск від 23 грудня 2026 року працюють і далі.
 
-[Завантажте двомовний архів](https://github.com/radiukpavlo/ucan-traffic-films/releases/download/feedback-2026-12-23-r2/ucan-traffic-films-en-uk.zip), розпакуйте його повністю й відкрийте **index-uk.html**. Оцініть зрозумілість матеріалів від 1 до 5. За бажанням додайте враження чи коментар до фільму, моменту або слайда. Скопіюйте або збережіть відгук, щоб надіслати його приватно тому, хто поділився матеріалами. Під час відкриття чернетки на GitHub текст передається сервісу. Ви самі вирішуєте, чи надсилати його. **Відгуки у GitHub Issues публічні. Кожен може прочитати їх і побачити ім’я облікового запису. Не додавайте особистих або конфіденційних даних.**
+Напишіть команді за адресою на [сторінці контактів](https://radiukpavlo.github.io/ucan-traffic-films/contacts-uk.html) або створіть звернення на GitHub. **Звернення на GitHub публічні. Кожен може прочитати їх і побачити назву вашого облікового запису. Не додавайте особистих або конфіденційних даних.**
 
 ## Credits and terms · Титри й умови
 
-Existing credits and licences apply. No new reuse licence is granted. Please share the page link with anyone who might like to comment. The pages, transcripts, films and presentations carry the relevant source and funding notices. The images in *images/player* serve only as page previews.
+Existing credits and licences apply. No new reuse licence is granted. The pages, transcripts and films carry the relevant source and funding notices.
 
-Чинні умови ліцензій та вимоги щодо зазначення авторства зберігаються. Нової ліцензії на повторне використання немає. Поділіться посиланням на сторінку з тими, хто хоче залишити відгук.
+Чинні умови ліцензій та вимоги щодо зазначення авторства зберігаються. Нової ліцензії на повторне використання немає.
 
 Funded by the European Union under HORIZON-MISS-2023-CIT-02 call, GA 101148374. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or CINEA. Neither the European Union nor the granting authority can be held responsible for them.
 

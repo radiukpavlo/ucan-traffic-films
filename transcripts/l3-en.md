@@ -23,12 +23,11 @@ Estimate from the elevation model · 3.0° · model-study truck · 9 000 kg
 
 [Simulation · Illustration · model study]
 
-vs standard learning controller · CO₂ · ▼4.7% · trip · ▼6.30 s · average waiting time · ▲6.46 s
+terrain-aware controller · vs standard learning controller · modelled CO₂ · ▼4.7% · trip time · ▼6.30 s · waiting time · ▲6.46 s
 
 ## Credits
 
 KhNU pilot team, Khmelnytskyi National University
-City of Khmelnytskyi
 ucan-ukraine.eu
 
 All results are from simulation. No controller was tested on the street.

@@ -111,12 +111,13 @@ These percentages cover the whole simulated network, with 10 of 61 controllers r
 
 All these results come from simulation. In the ten-junction model, the best detector-based controllers did better than the pattern plans. A field test would have to measure queues, delays and stops at real junctions.
 
+[00:02:38.367 · Label: 61 signals in the model, ten retimed.]
+
 [00:02:42.633 · Markers identify the approaches where a field test would have to measure waiting.]
 
 ## Credits
 
 KhNU pilot team, Khmelnytskyi National University
-City of Khmelnytskyi
 ucan-ukraine.eu
 
 All results are from simulation. No controller was tested on the street.
@@ -129,7 +130,9 @@ Topography-Aware Deep Reinforcement Learning with Contextual Reward Engineering 
 
 The KhNU pilot team used SUMO to compare a fixed plan and a trained controller in a digital twin of the junction of Svobody and Prybuzka.
 
-Scenario-Oriented Optimization of Traffic Signal Control for CO₂ Emissions Based on Traffic Patterns. Computer Modeling in Engineering & Sciences. Accepted for publication 9 December 2026, not yet published; no volume, article number or DOI
+18% less delay per vehicle: simulation · paper under review
+
+Scenario-Oriented Optimization of Traffic Signal Control for CO₂ Emissions Based on Traffic Patterns. Computer Modeling in Engineering & Sciences. Published online 24 December 2026. DOI 10.32604/cmes.2027.093617
 
 Map data © OpenStreetMap contributors, openstreetmap.org/copyright (ODbL 1.0)
 

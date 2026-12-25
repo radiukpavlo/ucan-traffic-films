@@ -17,7 +17,7 @@ Traffic in Khmelnytskyi changes throughout the day. In simulation studies, the K
 
 They are morning traffic, evening traffic, Hrechany, mixed traffic and low activity.
 
-[00:00:13.033 · Two arrows illustrate inbound movements. The marker locates S07.]
+[00:00:13.033 · Two arrows illustrate inbound movements. The marker locates the junction of Svobody and Prybuzka.]
 
 ## 00:00:17.667
 
@@ -36,7 +36,6 @@ In simulated traffic, it named the designed pattern with an average accuracy of 
 ## Credits
 
 KhNU pilot team, Khmelnytskyi National University
-City of Khmelnytskyi
 ucan-ukraine.eu
 
 All results are from simulation. No controller was tested on the street.

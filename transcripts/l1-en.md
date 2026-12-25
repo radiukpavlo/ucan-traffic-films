@@ -15,7 +15,7 @@ Morning · Evening · Hrechany · Mixed · Low activity
 
 [Simulation · Illustration]
 
-S07 · Svobody / Prybuzka · Evening traffic
+Svobody / Prybuzka · Evening traffic
 
 Average accuracy across patterns · 92.8–95.0%
 
@@ -30,7 +30,6 @@ Average accuracy across patterns · 92.8–95.0%
 ## Credits
 
 KhNU pilot team, Khmelnytskyi National University
-City of Khmelnytskyi
 ucan-ukraine.eu
 
 All results are from simulation. No controller was tested on the street.
