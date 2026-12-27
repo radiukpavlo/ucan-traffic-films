@@ -57,7 +57,7 @@ From the camera counts, the team built a digital twin with the junction’s real
 
 Here it runs the site’s fixed plan. The through signals turn amber. Left-turners have waited through their red, however long the queue, and go next.
 
-[00:01:16.500 · One vehicle, one simulated run. The hourglass shows 95 s of waiting in the left-turn queue. The countdown shows 2 s to green.]
+[00:01:16.500 · One vehicle, one simulated run. A yellow ring marks a red car. The label shows 95 s of waiting in the left-turn queue and 2 s to green.]
 
 ## 00:01:24.733
 
@@ -65,7 +65,7 @@ Here it runs the site’s fixed plan. The through signals turn amber. Left-turne
 
 In the twin, a trained controller adjusted green times according to queues. Against the fixed plan, it cut delay per vehicle by 18%. A tuned MaxPressure controller did at least as well.
 
-[00:01:27.733 · The split screen follows one vehicle. The percentage compares mean delay across simulated demand under the fixed plan and the trained controller.]
+[00:01:27.733 · The split screen goes back 18 s and shows the same red car: with the fixed plan it is still waiting, with the trained controller it has already gone. The percentage compares mean delay across simulated demand under the fixed plan and the trained controller.]
 
 ## 00:01:39.100
 
